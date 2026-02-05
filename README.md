@@ -21,6 +21,31 @@ A clean, reusable Android library for data visualization built with Jetpack Comp
 
 ### Add to your project
 
+**Option 1: Using JitPack (Recommended for external projects)**
+
+1.  Add the JitPack repository to your `settings.gradle.kts`:
+
+    ```kotlin
+    dependencyResolutionManagement {
+        repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+        repositories {
+            google()
+            mavenCentral()
+            maven { url = uri("https://jitpack.io") }
+        }
+    }
+    ```
+
+2.  Add the dependency in your module's `build.gradle.kts`:
+
+    ```kotlin
+    dependencies {
+        implementation("com.github.sumitkdm8:maven-data-visualization:v1.0.0")
+    }
+    ```
+
+**Option 2: Local Module (For development)**
+
 1.  Include the library module in your `settings.gradle.kts`:
 
     ```kotlin
